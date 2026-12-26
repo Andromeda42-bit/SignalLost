@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://df6bkdrcmc25y"]
+
+[ext_resource type="Script" uid="uid://c6naoawpu7f3p" path="res://scripts/player.gd" id="1_dqkch"]
+[ext_resource type="Texture2D" uid="uid://bgtii0qawbmmf" path="res://assets/Robot-idle-back.png" id="1_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://bhfjipw6ojvqf" path="res://assets/Robot-idle-front.png" id="2_dqkch"]
+[ext_resource type="Texture2D" uid="uid://bvw1xcbh43mps" path="res://assets/Robot-idle-left.png" id="3_qlg0r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tuyoq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qhqgy")
+}],
+"loop": true,
+"name": &"idle back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqkch")
+}],
+"loop": true,
+"name": &"idle front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qlg0r")
+}],
+"loop": true,
+"name": &"idle left_right",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqkch"]
+size = Vector2(16, 19)
+
+[node name="player" type="CharacterBody2D" unique_id=1026420866]
+script = ExtResource("1_dqkch")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=248832286]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_tuyoq")
+animation = &"idle left_right"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925831503]
+position = Vector2(1, 0.5)
+shape = SubResource("RectangleShape2D_dqkch")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=767445103]
