@@ -41,10 +41,12 @@ script = ExtResource("1_dqkch")
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=248832286]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_tuyoq")
-animation = &"idle left_right"
+animation = &"idle back"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925831503]
-position = Vector2(1, 0.5)
+position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_dqkch")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=767445103]
+zoom = Vector2(4, 4)
+position_smoothing_speed = 4.0
