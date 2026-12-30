@@ -5,9 +5,13 @@
 [ext_resource type="Texture2D" uid="uid://d3hw4ty6ybo61" path="res://assets/ctrlcentre.png" id="3_sugp2"]
 [ext_resource type="Script" uid="uid://clkht2twny86j" path="res://scripts/terminal.gd" id="4_jyhfs"]
 [ext_resource type="FontFile" uid="uid://mjnqbjgktnt7" path="res://assets/monogram/ttf/monogram.ttf" id="5_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://dw0cevwp5kwnv" path="res://assets/powerthingidk.png" id="6_tefeu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j2jfr"]
 size = Vector2(77, 71)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjg73"]
+size = Vector2(48.5, 51.75)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
 size = Vector2(68, 36)
@@ -153,6 +157,9 @@ size = Vector2(16, 3)
 [sub_resource type="CircleShape2D" id="CircleShape2D_tbgi4"]
 radius = 25.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bu4jf"]
+size = Vector2(31, 18)
+
 [sub_resource type="LabelSettings" id="LabelSettings_sugp2"]
 font = ExtResource("5_tbgi4")
 font_size = 6
@@ -178,6 +185,16 @@ script = ExtResource("4_jyhfs")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="terminal/Area2D" unique_id=1951416480]
 position = Vector2(-44.5, -3.5)
 shape = SubResource("RectangleShape2D_j2jfr")
+
+[node name="Powerthingidk" type="Sprite2D" parent="." unique_id=1058585353]
+position = Vector2(322, 131)
+texture = ExtResource("6_tefeu")
+
+[node name="Area2D" type="Area2D" parent="Powerthingidk" unique_id=278704091]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Powerthingidk/Area2D" unique_id=1579347768]
+position = Vector2(56.75, 61.125)
+shape = SubResource("RectangleShape2D_bjg73")
 
 [node name="player" parent="." unique_id=1026420866 instance=ExtResource("1_o5qli")]
 position = Vector2(256, 88)
@@ -379,6 +396,10 @@ shape = SubResource("RectangleShape2D_ty1g6")
 [node name="CollisionShape2D49" type="CollisionShape2D" parent="collisions" unique_id=681013729]
 position = Vector2(279, 127)
 shape = SubResource("CircleShape2D_tbgi4")
+
+[node name="CollisionShape2D50" type="CollisionShape2D" parent="collisions" unique_id=1692240330]
+position = Vector2(372.5, 176)
+shape = SubResource("RectangleShape2D_bu4jf")
 
 [node name="press e" type="Label" parent="." unique_id=1287066321]
 visible = false
