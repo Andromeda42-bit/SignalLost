@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://cdm0idk1o6rb0"]
+
+[ext_resource type="Script" uid="uid://cmlclukv7om6k" path="res://scripts/powerpuzzle.gd" id="1_3baek"]
+[ext_resource type="Texture2D" uid="uid://cfso3xht6exgk" path="res://assets/puzzle1/puzzle1.png" id="1_5fw05"]
+[ext_resource type="Texture2D" uid="uid://tclc4egwqvpr" path="res://assets/puzzle1/puzzle1_straightf.png" id="2_cf5gt"]
+[ext_resource type="Texture2D" uid="uid://dm03edijeexxr" path="res://assets/puzzle1/puzzle1_cornerff.png" id="3_nctoq"]
+[ext_resource type="Texture2D" uid="uid://bawar0mf10it1" path="res://assets/puzzle1/puzzle1_powersource.png" id="4_ayjf5"]
+[ext_resource type="Texture2D" uid="uid://xvcvu8jvtokj" path="res://assets/puzzle1/puzzle1_reciever_off.png" id="4_tsg0x"]
+
+[node name="powerpuzzle" type="Control" unique_id=87029329]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3baek")
+
+[node name="puzzlemain" type="TextureRect" parent="." unique_id=491536066]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 14.0
+offset_right = 244.0
+offset_bottom = 158.0
+texture = ExtResource("1_5fw05")
+
+[node name="status" type="Label" parent="puzzlemain" unique_id=1258626044]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="circuit" type="GridContainer" parent="puzzlemain" unique_id=973652626]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 25.0
+offset_right = 66.0
+offset_bottom = 65.0
+theme_override_constants/h_separation = -1
+theme_override_constants/v_separation = -1
+columns = 4
+
+[node name="tile1r1" type="TextureButton" parent="puzzlemain/circuit" unique_id=1671113044]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile2r1" type="TextureButton" parent="puzzlemain/circuit" unique_id=129652474]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile3r1" type="TextureButton" parent="puzzlemain/circuit" unique_id=1326696740]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("4_tsg0x")
+
+[node name="tile4r1" type="TextureButton" parent="puzzlemain/circuit" unique_id=1012351664]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile1r2" type="TextureButton" parent="puzzlemain/circuit" unique_id=1615053943]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile2r2" type="TextureButton" parent="puzzlemain/circuit" unique_id=2053803354]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile3r2" type="TextureButton" parent="puzzlemain/circuit" unique_id=2020819280]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile4r2" type="TextureButton" parent="puzzlemain/circuit" unique_id=1939941354]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile1r3" type="TextureButton" parent="puzzlemain/circuit" unique_id=257193903]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile2r3" type="TextureButton" parent="puzzlemain/circuit" unique_id=1603719921]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile3r3" type="TextureButton" parent="puzzlemain/circuit" unique_id=1046551679]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile4r3" type="TextureButton" parent="puzzlemain/circuit" unique_id=1124735092]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile1r4" type="TextureButton" parent="puzzlemain/circuit" unique_id=683122459]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("4_ayjf5")
+
+[node name="tile2r4" type="TextureButton" parent="puzzlemain/circuit" unique_id=1750180767]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
+
+[node name="tile3r4" type="TextureButton" parent="puzzlemain/circuit" unique_id=725148547]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("2_cf5gt")
+
+[node name="tile4r4" type="TextureButton" parent="puzzlemain/circuit" unique_id=867831053]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture_normal = ExtResource("3_nctoq")
